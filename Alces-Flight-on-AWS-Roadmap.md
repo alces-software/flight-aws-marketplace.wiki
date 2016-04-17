@@ -5,7 +5,7 @@
 [Gridware enhancements](../../issues/11)
  - repo overhaul
  - release stable repo
- - binary package overall
+ - binary package overhall
  - dependency resolution overhaul
  - depot overhaul
 
