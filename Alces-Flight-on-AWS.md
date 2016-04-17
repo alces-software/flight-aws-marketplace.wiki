@@ -1,6 +1,6 @@
 # Roadmap
 
-2016.2 (may 2016)
+## 2016.2 (may 2016)
 
 Gridware enhancements:
  - repo overhaul
@@ -17,7 +17,7 @@ Launching enhancements:
  - user specified VPC
  - true autoscaling
 
-2016.3 (august 2016)
+## 2016.3 (august 2016)
 
 Personality features:
  - clusterware configuration data auto setup
@@ -39,7 +39,7 @@ Launching enhancements:
  - 64 node cluster with user storage and parallel scratch storage options
  - Backup / Snapshot restore functionality
 
-2016.4 (november 2016)
+## 2016.4 (november 2016)
 
 Multi user support
  - True ‘shared’ environment for non-emphermeral use
